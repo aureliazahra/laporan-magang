@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Placeholder dokumentasi rapat tim, ilustrasi geometris abstrak">
+  <defs>
+    <linearGradient id="d2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111115"/>
+      <stop offset=".5" stop-color="#2A050D"/>
+      <stop offset="1" stop-color="#08080A"/>
+    </linearGradient>
+    <linearGradient id="d2-edge" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FF1E42"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#d2-bg)"/>
+  <g fill="none" stroke="#F4F4F5" stroke-opacity=".04">
+    <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M0 700H1200"/>
+    <path d="M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800M800 0V800M900 0V800M1000 0V800M1100 0V800"/>
+  </g>
+
+  <circle cx="600" cy="400" r="230" fill="none" stroke="#1F1F24" stroke-width="2"/>
+  <circle cx="600" cy="400" r="150" fill="none" stroke="#F4F4F5" stroke-opacity=".08"/>
+  <path d="M600 170V630M370 400H830" stroke="#F4F4F5" stroke-opacity=".06"/>
+  <path d="M600 170L790 285V515L600 630L410 515V285Z" fill="#08080A" fill-opacity=".7" stroke="url(#d2-edge)" stroke-width="2"/>
+
+  <g stroke="#FF1E42" stroke-opacity=".45" stroke-width="2" fill="none">
+    <path d="M600 400L600 170"/>
+    <path d="M600 400L790 285"/>
+    <path d="M600 400L790 515"/>
+    <path d="M600 400L600 630"/>
+    <path d="M600 400L410 515"/>
+    <path d="M600 400L410 285"/>
+  </g>
+
+  <g fill="#2A050D" stroke="#F59E0B" stroke-width="2">
+    <circle cx="600" cy="160" r="26"/>
+    <circle cx="800" cy="275" r="26"/>
+    <circle cx="800" cy="525" r="26"/>
+    <circle cx="600" cy="640" r="26"/>
+    <circle cx="400" cy="525" r="26"/>
+    <circle cx="400" cy="275" r="26"/>
+  </g>
+  <g fill="#FF1E42">
+    <circle cx="600" cy="160" r="8"/>
+    <circle cx="800" cy="525" r="8"/>
+    <circle cx="400" cy="275" r="8"/>
+  </g>
+  <circle cx="600" cy="400" r="34" fill="#F59E0B" fill-opacity=".15" stroke="#F59E0B"/>
+  <rect x="588" y="388" width="24" height="24" fill="#FF1E42" fill-opacity=".8"/>
+
+  <rect x="1" y="1" width="1198" height="798" fill="none" stroke="#1F1F24"/>
+</svg>

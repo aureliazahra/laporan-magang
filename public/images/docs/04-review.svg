@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Placeholder dokumentasi review dan pengujian, ilustrasi geometris abstrak">
+  <defs>
+    <linearGradient id="d4-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111115"/>
+      <stop offset=".5" stop-color="#08080A"/>
+      <stop offset="1" stop-color="#2A050D"/>
+    </linearGradient>
+    <linearGradient id="d4-edge" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FF1E42"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#d4-bg)"/>
+  <g fill="none" stroke="#F4F4F5" stroke-opacity=".04">
+    <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M0 700H1200"/>
+    <path d="M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800M800 0V800M900 0V800M1000 0V800M1100 0V800"/>
+  </g>
+
+  <rect x="120" y="160" width="440" height="480" fill="#08080A" stroke="#1F1F24" stroke-width="2"/>
+  <rect x="640" y="160" width="440" height="480" fill="#08080A" stroke="url(#d4-edge)" stroke-width="2"/>
+  <path d="M120 160H560V224H120Z" fill="#111115"/>
+  <path d="M640 160H1080V224H640Z" fill="#111115"/>
+  <rect x="120" y="160" width="440" height="4" fill="#1F1F24"/>
+  <rect x="640" y="160" width="440" height="4" fill="url(#d4-edge)"/>
+
+  <g fill="#F4F4F5" opacity=".14">
+    <rect x="160" y="270" width="220" height="8"/><rect x="160" y="310" width="300" height="8"/>
+    <rect x="160" y="350" width="180" height="8"/><rect x="160" y="390" width="260" height="8"/>
+    <rect x="160" y="430" width="320" height="8"/><rect x="160" y="470" width="200" height="8"/>
+    <rect x="160" y="510" width="280" height="8"/>
+  </g>
+  <g stroke="#FF1E42" stroke-opacity=".6" stroke-width="2" fill="none">
+    <path d="M160 270L184 294L224 254"/>
+    <path d="M160 390L184 414L224 374"/>
+    <path d="M160 510L184 534L224 494"/>
+  </g>
+
+  <g fill="#F4F4F5" opacity=".18">
+    <rect x="680" y="270" width="240" height="8"/><rect x="680" y="310" width="180" height="8"/>
+    <rect x="680" y="350" width="300" height="8"/><rect x="680" y="390" width="220" height="8"/>
+    <rect x="680" y="430" width="280" height="8"/><rect x="680" y="470" width="160" height="8"/>
+    <rect x="680" y="510" width="260" height="8"/>
+  </g>
+  <g stroke="#F59E0B" stroke-width="3" fill="none">
+    <path d="M680 270L704 294L744 254"/>
+    <path d="M680 350L704 374L744 334"/>
+    <path d="M680 430L704 454L744 414"/>
+    <path d="M680 510L704 534L744 494"/>
+  </g>
+
+  <path d="M560 400H640" stroke="#FF1E42" stroke-width="2"/>
+  <path d="M600 360L640 400L600 440" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="600" cy="400" r="6" fill="#FF1E42"/>
+
+  <rect x="1" y="1" width="1198" height="798" fill="none" stroke="#1F1F24"/>
+</svg>

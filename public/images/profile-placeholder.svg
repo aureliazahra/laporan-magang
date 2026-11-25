@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-label="Placeholder foto profil siswa, ilustrasi geometris abstrak">
+  <defs>
+    <linearGradient id="p-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A050D"/>
+      <stop offset=".55" stop-color="#111115"/>
+      <stop offset="1" stop-color="#08080A"/>
+    </linearGradient>
+    <linearGradient id="p-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF1E42"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="p-form" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#450A15"/>
+      <stop offset="1" stop-color="#111115"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="800" fill="url(#p-bg)"/>
+  <g fill="none" stroke="#F4F4F5" stroke-opacity=".045">
+    <path d="M0 100H640M0 200H640M0 300H640M0 400H640M0 500H640M0 600H640M0 700H640"/>
+    <path d="M80 0V800M160 0V800M240 0V800M320 0V800M400 0V800M480 0V800M560 0V800"/>
+  </g>
+
+  <path d="M40 40H180V44H44V180H40Z" fill="url(#p-edge)"/>
+  <path d="M600 760H460V756H596V620H600Z" fill="url(#p-edge)"/>
+  <path d="M40 700V760H100" fill="none" stroke="#FF1E42" stroke-width="2"/>
+  <path d="M600 100V40H540" fill="none" stroke="#F59E0B" stroke-width="2"/>
+
+  <circle cx="320" cy="312" r="152" fill="none" stroke="#F59E0B" stroke-opacity=".35"/>
+  <circle cx="320" cy="312" r="186" fill="none" stroke="#FF1E42" stroke-opacity=".18"/>
+
+  <path d="M320 168L420 226V338L320 396L220 338V226Z" fill="url(#p-form)" stroke="url(#p-edge)" stroke-width="2"/>
+  <path d="M320 168V396M220 226L420 338M420 226L220 338" stroke="#F4F4F5" stroke-opacity=".12"/>
+
+  <path d="M168 800L196 592L264 536H376L444 592L472 800Z" fill="#08080A" stroke="#1F1F24" stroke-width="2"/>
+  <path d="M264 536L320 632L376 536" fill="none" stroke="#FF1E42" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M196 592H444" stroke="#F59E0B" stroke-opacity=".5"/>
+  <path d="M320 632V800" stroke="#F4F4F5" stroke-opacity=".08"/>
+
+  <g fill="#F59E0B" opacity=".75">
+    <rect x="286" y="272" width="12" height="12"/>
+    <rect x="342" y="272" width="12" height="12"/>
+  </g>
+  <path d="M300 330H340" stroke="#FF1E42" stroke-width="3"/>
+
+  <rect x="1" y="1" width="638" height="798" fill="none" stroke="#1F1F24"/>
+</svg>

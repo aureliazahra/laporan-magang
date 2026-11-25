@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Placeholder dokumentasi presentasi hasil, ilustrasi geometris abstrak">
+  <defs>
+    <linearGradient id="d5-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A050D"/>
+      <stop offset=".45" stop-color="#08080A"/>
+      <stop offset="1" stop-color="#111115"/>
+    </linearGradient>
+    <linearGradient id="d5-edge" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF1E42"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#d5-bg)"/>
+  <g fill="none" stroke="#F4F4F5" stroke-opacity=".04">
+    <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M0 700H1200"/>
+    <path d="M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800M800 0V800M900 0V800M1000 0V800M1100 0V800"/>
+  </g>
+
+  <path d="M120 640H1080" stroke="#1F1F24" stroke-width="2"/>
+  <path d="M120 640V200" stroke="#1F1F24" stroke-width="2"/>
+  <g stroke="#F4F4F5" stroke-opacity=".07">
+    <path d="M120 520H1080M120 400H1080M120 280H1080"/>
+  </g>
+
+  <g fill="#FF1E42" fill-opacity=".8">
+    <rect x="200" y="440" width="80" height="200"/>
+    <rect x="340" y="360" width="80" height="280"/>
+    <rect x="480" y="460" width="80" height="180"/>
+    <rect x="620" y="300" width="80" height="340"/>
+    <rect x="760" y="380" width="80" height="260"/>
+    <rect x="900" y="240" width="80" height="400"/>
+  </g>
+  <path d="M240 400L380 320L520 420L660 260L800 340L940 200" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <g fill="#F59E0B">
+    <rect x="232" y="392" width="16" height="16"/>
+    <rect x="372" y="312" width="16" height="16"/>
+    <rect x="512" y="412" width="16" height="16"/>
+    <rect x="652" y="252" width="16" height="16"/>
+    <rect x="792" y="332" width="16" height="16"/>
+    <rect x="932" y="192" width="16" height="16"/>
+  </g>
+
+  <rect x="120" y="130" width="300" height="54" fill="#08080A" stroke="url(#d5-edge)"/>
+  <g fill="#F4F4F5" opacity=".3">
+    <rect x="150" y="150" width="120" height="8"/>
+    <rect x="286" y="150" width="60" height="8" fill="#FF1E42" opacity=".8"/>
+  </g>
+  <path d="M1020 130H1080V190H1020Z" fill="#450A15" stroke="#F59E0B"/>
+  <path d="M1040 160L1060 160M1050 150V170" stroke="#F59E0B"/>
+
+  <rect x="1" y="1" width="1198" height="798" fill="none" stroke="#1F1F24"/>
+</svg>

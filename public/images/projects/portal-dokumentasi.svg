@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Ilustrasi placeholder portal dokumentasi internal">
+  <rect width="1200" height="750" fill="#111115"/>
+  <g stroke="#1F1F24" stroke-width="1">
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200M0 630H1200M0 720H1200"/>
+    <path d="M120 0V750M240 0V750M360 0V750M480 0V750M600 0V750M720 0V750M840 0V750M960 0V750M1080 0V750"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="748" fill="none" stroke="#1F1F24"/>
+  <rect x="0" y="0" width="1200" height="64" fill="#08080A"/>
+  <path d="M0 64H1200" stroke="#1F1F24"/>
+  <rect x="32" y="24" width="14" height="14" fill="#F59E0B"/>
+  <rect x="60" y="27" width="150" height="8" fill="#F4F4F5" opacity=".5"/>
+  <rect x="430" y="18" width="340" height="28" fill="#111115" stroke="#1F1F24"/>
+  <rect x="448" y="28" width="150" height="8" fill="#8B8B95" opacity=".45"/>
+  <rect x="0" y="64" width="300" height="686" fill="#08080A"/>
+  <path d="M300 64V750" stroke="#1F1F24"/>
+  <rect x="28" y="96" width="90" height="7" fill="#8B8B95" opacity=".5"/>
+  <g fill="#8B8B95" opacity=".42">
+    <rect x="28" y="140" width="150" height="7"/><rect x="28" y="180" width="120" height="7"/>
+    <rect x="28" y="220" width="170" height="7"/><rect x="28" y="260" width="135" height="7"/>
+    <rect x="28" y="300" width="155" height="7"/><rect x="28" y="340" width="110" height="7"/>
+    <rect x="28" y="380" width="165" height="7"/><rect x="28" y="420" width="140" height="7"/>
+  </g>
+  <rect x="14" y="128" width="3" height="24" fill="#FF1E42"/>
+  <rect x="28" y="500" width="100" height="7" fill="#F59E0B" opacity=".7"/>
+  <g fill="#8B8B95" opacity=".35"><rect x="28" y="540" width="160" height="7"/><rect x="28" y="580" width="130" height="7"/></g>
+  <g fill="#F4F4F5" opacity=".7">
+    <rect x="360" y="112" width="420" height="18"/>
+    <rect x="360" y="152" width="300" height="8" fill="#8B8B95" opacity=".6"/>
+    <rect x="360" y="172" width="350" height="8" fill="#8B8B95" opacity=".6"/>
+    <rect x="360" y="192" width="260" height="8" fill="#8B8B95" opacity=".6"/>
+  </g>
+  <rect x="360" y="240" width="780" height="210" fill="#08080A" stroke="#1F1F24"/>
+  <path d="M360 278H1140" stroke="#1F1F24"/>
+  <rect x="380" y="252" width="60" height="7" fill="#F59E0B" opacity=".8"/>
+  <g fill="#FF1E42" opacity=".65"><rect x="380" y="304" width="90" height="7"/></g>
+  <g fill="#8B8B95" opacity=".5">
+    <rect x="380" y="336" width="420" height="7"/><rect x="380" y="364" width="360" height="7"/>
+    <rect x="380" y="392" width="500" height="7"/>
+  </g>
+  <rect x="360" y="480" width="780" height="180" fill="#08080A" stroke="#1F1F24"/>
+  <g fill="#8B8B95" opacity=".5"><rect x="384" y="506" width="600" height="7"/><rect x="384" y="538" width="520" height="7"/><rect x="384" y="570" width="580" height="7"/><rect x="384" y="602" width="450" height="7"/></g>
+  <rect x="360" y="688" width="160" height="8" fill="#F4F4F5" opacity=".4"/>
+</svg>
