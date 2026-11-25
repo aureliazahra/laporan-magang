@@ -85,6 +85,8 @@ export interface IdukaSection {
   label: string;
   eyebrow: string;
   namaPerusahaan: string;
+  /** Logo IDUKA dipakai kartu dengan rotating glow border. */
+  logo: Foto;
   bidangUsaha: string;
   alamat: string;
   deskripsiSingkat: string;
@@ -307,6 +309,10 @@ export const internshipData = {
     label: "Profil IDUKA",
     eyebrow: "Tempat Magang",
     namaPerusahaan: "PT Lumina Teknologi Indonesia",
+    logo: {
+      src: "/images/iduka/logo-placeholder.svg",
+      alt: "Logo placeholder PT Lumina Teknologi Indonesia — akan diganti logo asli.",
+    },
     bidangUsaha: "Pengembangan perangkat lunak & konsultasi transformasi digital",
     alamat:
       "Jl. Teknologi Raya No. 21, Kawasan Industri Kreatif, Jakarta Selatan, DKI Jakarta",

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Logo PT Lumina Teknologi Indonesia">
+  <rect width="240" height="180" fill="#08080a"/>
+  <path d="M0 0H196L240 44V180H44L0 136Z" fill="#111115" stroke="#f59e0b" stroke-width="2"/>
+  <path d="M16 16H40M16 16V40M224 164H200M224 164V140" stroke="#ff1e42" stroke-width="2"/>
+  <circle cx="120" cy="84" r="42" fill="none" stroke="#f59e0b" stroke-width="1.5" opacity="0.7"/>
+  <path d="M120 42V126M78 84H162" stroke="#1f1f24" stroke-width="1"/>
+  <text x="120" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="700" fill="#f4f4f5" letter-spacing="4">LTI</text>
+  <text x="120" y="150" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#8b8b95" letter-spacing="2">IDUKA // VERIFIED</text>
+</svg>
