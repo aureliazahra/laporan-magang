@@ -1,14 +1,62 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { internshipData } from "@/data/internshipData";
 import { Badge } from "@/components/ui/Badge";
-import { BentoCard } from "@/components/ui/BentoCard";
 import { Icon } from "@/components/ui/Icon";
 import { InteractiveCard } from "@/components/ui/InteractiveCard";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeader } from "@/components/ui/Section";
 
-console.log({ Badge, BentoCard, Icon, InteractiveCard, Reveal, Section, SectionHeader, Image, ArrowUpRight });
+/* Chrome HUD: literal decoratif, bukan konten yang dikelola di internshipData. */
+const HUD = {
+  pass: "OPERATOR // INTERNSHIP PASS",
+  verified: "ACTIVE // VERIFIED",
+  dossier: "01 // BIODATA_DOSSIER",
+  links: "// COMMS.LINK",
+} as const;
+
+/* Class Tailwind ditulis literal agar terdeteksi oleh scanner Tailwind v4. */
+const CHAMFER_SM =
+  "[clip-path:polygon(0_0,calc(100%_-_10px)_0,100%_10px,100%_100%,10px_100%,0_calc(100%_-_10px))]";
+const CHAMFER_MD =
+  "[clip-path:polygon(0_0,calc(100%_-_16px)_0,100%_16px,100%_100%,16px_100%,0_calc(100%_-_16px))]";
+const CHAMFER_LG =
+  "[clip-path:polygon(0_0,calc(100%_-_22px)_0,100%_22px,100%_100%,22px_100%,0_calc(100%_-_22px))]";
+const SCANLINE =
+  "bg-[repeating-linear-gradient(0deg,rgba(255,255,255,0.06)_0px,rgba(255,255,255,0.06)_1px,transparent_1px,transparent_4px)]";
+
+/** Lebar batang barcode deterministik — aman untuk SSR/hydration. */
+const BARCODE_WIDTHS = [
+  2, 1, 3, 1, 1, 2, 4, 1, 2, 1, 1, 3, 2, 1, 4, 1, 1, 2, 3, 1, 2, 1, 4, 2, 1,
+  1, 3, 2, 1, 4, 1, 2, 1, 3,
+];
+
+type DataModuleProps = {
+  code: string;
+  label: string;
+  children: ReactNode;
+};
+
+/** Modul data bergaya terminal dengan sudut terpotong. */
+function DataModule({ code, label, children }: DataModuleProps) {
+  return (
+    <div
+      className={`relative bg-gradient-to-br from-line to-line/40 p-px ${CHAMFER_SM}`}
+    >
+      <div className={`relative h-full bg-surface px-4 py-4 ${CHAMFER_SM}`}>
+        <div className="flex items-center justify-between gap-2">
+          <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+            {label}
+          </p>
+          <span className="font-mono text-[9px] text-accent">{code}</span>
+        </div>
+        <div className="mt-3">{children}</div>
+      </div>
+    </div>
+  );
+}
+
 export function Biodata() {
   const { biodata, hero, labels } = internshipData;
 
@@ -20,147 +68,304 @@ export function Biodata() {
       title={biodata.label}
       hideHeader
     >
-      <div className="grid gap-6 lg:grid-cols-12 lg:gap-10">
-        {/* Featured portrait — pertama di DOM agar muncul di atas saat mobile. */}
-        <Reveal className="order-first lg:order-none lg:col-span-5 lg:col-start-8 lg:row-start-1">
-          <InteractiveCard className="h-full">
-            <figure className="group/portrait relative h-[520px] w-full sm:h-[600px] lg:h-[680px]">
-              <div className="relative h-full w-full overflow-hidden rounded-[2px] bg-gradient-to-br from-accent via-line to-gold p-px">
-                <div className="relative h-full w-full overflow-hidden rounded-[1px] bg-obsidian">
-                  <Image
-                    src={biodata.foto.src}
-                    alt={biodata.foto.alt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover transition-transform duration-700 ease-out group-hover/portrait:scale-[1.05]"
-                  />
+      <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
+        {/* ---------------------------------------------------------------- */}
+        {/* Digital ID Card — lanyard badge dengan tilt halus.              */}
+        {/* ---------------------------------------------------------------- */}
+        <Reveal className="order-first lg:order-none lg:col-span-5">
+          <InteractiveCard className={`h-full rounded-none p-0 ${CHAMFER_MD}`}>
+            <div
+              className={`relative flex h-full flex-col bg-gradient-to-br from-accent via-line to-gold p-px ${CHAMFER_MD}`}
+            >
+              <div
+                className={`relative flex h-full flex-col bg-obsidian ${CHAMFER_MD}`}
+              >
+                {/* Slot lanyard digital */}
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-[calc(50%-24px)] top-0 h-3 w-px bg-line"
+                />
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-[calc(50%+24px)] top-0 h-3 w-px bg-line"
+                />
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-1/2 top-2 h-2.5 w-12 -translate-x-1/2 rounded-full border border-line bg-surface"
+                />
+
+                <div className="flex items-start justify-between gap-3 px-5 pb-4 pt-9 sm:px-6">
+                  <div className="min-w-0">
+                    <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-accent">
+                      {HUD.pass}
+                    </p>
+                    <p className="mt-1 font-mono text-[10px] tracking-[0.18em] text-muted">
+                      {labels.nisn} / {hero.nisn}
+                    </p>
+                  </div>
                   <span
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian/55 via-transparent to-transparent"
-                  />
+                    className="font-mono text-lg leading-none text-gold"
+                  >
+                    +
+                  </span>
+                </div>
+
+                {/* Foto dossier */}
+                <div className="px-5 sm:px-6">
+                  <figure
+                    className={`relative aspect-[4/5] bg-gradient-to-br from-accent/70 via-line to-gold/70 p-[3px] ${CHAMFER_MD}`}
+                  >
+                    <div
+                      className={`relative h-full w-full overflow-hidden bg-obsidian ${CHAMFER_SM}`}
+                    >
+                      <Image
+                        src={biodata.foto.src}
+                        alt={biodata.foto.alt}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 40vw"
+                        className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className={`pointer-events-none absolute inset-0 ${SCANLINE}`}
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian/75 via-transparent to-obsidian/20"
+                      />
+                    </div>
+
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute left-3 top-3 font-mono text-xs leading-none text-accent/80"
+                    >
+                      +
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute bottom-3 right-3 font-mono text-xs leading-none text-gold/80"
+                    >
+                      +
+                    </span>
+
+                    <span className="absolute right-3 top-3 z-10 inline-flex items-center gap-2 border border-line bg-obsidian/90 px-2 py-1 font-mono text-[9px] uppercase tracking-[0.12em] text-ink">
+                      <span
+                        aria-hidden="true"
+                        className="h-1.5 w-1.5 bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]"
+                      />
+                      {HUD.verified}
+                    </span>
+
+                    <figcaption className="absolute bottom-3 left-3 z-10 border-l-2 border-accent bg-obsidian/85 px-2 py-1 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
+                      {biodata.fotoBadge}
+                    </figcaption>
+                  </figure>
+                </div>
+
+                {/* Label vertikal di pinggir kartu */}
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute right-2 top-1/3 hidden font-mono text-[9px] uppercase tracking-[0.24em] text-muted/60 [writing-mode:vertical-rl] md:block"
+                >
+                  {labels.profilSiswa}
+                </span>
+
+                {/* Footer kartu: jurusan, kelas, serial & barcode */}
+                <div className="mt-auto px-5 pb-6 pt-6 sm:px-6">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+                        {labels.profilSiswa}
+                      </p>
+                      <p className="mt-1 text-sm font-semibold leading-snug text-ink">
+                        {biodata.jurusan}
+                      </p>
+                    </div>
+                    <Badge tone="gold" className="shrink-0">
+                      {hero.kelas}
+                    </Badge>
+                  </div>
+
+                  <div className="mt-5 border-t border-line pt-4">
+                    <div className="flex items-center justify-between gap-3 font-mono text-[9px] uppercase tracking-[0.18em]">
+                      <span className="text-muted">ID.SERIAL</span>
+                      <span className="tracking-[0.2em] text-ink">{hero.nisn}</span>
+                    </div>
+                    <div
+                      aria-hidden="true"
+                      className="mt-3 flex h-9 items-stretch gap-[2px] overflow-hidden"
+                    >
+                      {BARCODE_WIDTHS.map((width, index) => (
+                        <span
+                          key={index}
+                          className="h-full bg-ink/80"
+                          style={{ width: `${width}px` }}
+                        />
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </div>
-
-              <figcaption className="absolute left-4 top-4 z-10 inline-flex items-center gap-2 border border-line bg-obsidian/90 px-3 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-ink">
-                <span aria-hidden="true" className="h-1.5 w-1.5 bg-accent" />
-                {biodata.fotoBadge}
-              </figcaption>
-
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute -left-2 -top-2 h-10 w-10 border-l border-t border-accent/70"
-              />
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute -bottom-2 -right-2 h-10 w-10 border-b border-r border-gold/70"
-              />
-            </figure>
+            </div>
           </InteractiveCard>
         </Reveal>
 
-        {/* Konten editorial — kolom kiri saat desktop. */}
-        <Reveal
-          delay={0.06}
-          className="lg:col-span-7 lg:col-start-1 lg:row-start-1"
-        >
-          <div className="flex h-full flex-col">
-            <SectionHeader
-              index="01"
-              eyebrow={biodata.eyebrow}
-              title={biodata.label}
+        {/* ---------------------------------------------------------------- */}
+        {/* Tactical Digital Info Panel                                      */}
+        {/* ---------------------------------------------------------------- */}
+        <Reveal delay={0.06} className="lg:col-span-7">
+          <div
+            className={`relative h-full overflow-hidden bg-gradient-to-br from-line via-surface to-line/60 p-px ${CHAMFER_LG}`}
+          >
+            <span
+              aria-hidden="true"
+              className="pattern-grid pointer-events-none absolute inset-0 opacity-40"
             />
-
-            <BentoCard className="mt-8 h-full">
-              <span
-                aria-hidden="true"
-                className="mb-4 block h-px w-12 bg-accent"
-              />
-              <h3 className="text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-5xl">
-                {biodata.namaLengkap}
-              </h3>
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink/85 md:text-lg">
-                {biodata.profilSingkat}
-              </p>
-
-              <div className="mt-7 flex flex-wrap gap-2">
-                <Badge tone="gold">{biodata.jurusan}</Badge>
-                <Badge>
-                  {labels.periodeMagang}: {hero.periode.label}
-                </Badge>
+            <div
+              className={`relative h-full bg-surface/80 px-5 py-6 sm:px-8 sm:py-8 ${CHAMFER_LG}`}
+            >
+              {/* Header dossier */}
+              <div className="flex items-center justify-between gap-4">
+                <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-gold">
+                  {HUD.dossier}
+                </p>
+                <span
+                  aria-hidden="true"
+                  className="font-mono text-[10px] tracking-[0.2em] text-muted"
+                >
+                  + + +
+                </span>
               </div>
 
-              <div className="mt-8 flex items-stretch gap-4 border-t border-line pt-6">
-                <div className="relative h-28 w-24 shrink-0 overflow-hidden rounded-[2px] border border-line bg-obsidian">
-                  <Image
-                    src={biodata.foto.src}
-                    alt={biodata.foto.alt}
-                    width={96}
-                    height={120}
-                    sizes="96px"
-                    className="h-full w-full object-cover"
-                  />
-                </div>
-                <div className="min-w-0">
-                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">
-                    {labels.alamat}
+              <div className="mt-6 flex items-start gap-4">
+                <SectionHeader
+                  index="01"
+                  eyebrow={biodata.eyebrow}
+                  title={biodata.namaLengkap}
+                  className="min-w-0 flex-1 [&_h2]:text-[clamp(2.25rem,5vw,4rem)] [&_h2]:font-bold [&_h2]:leading-[0.98] [&_h2]:tracking-[-0.06em]"
+                />
+                <span
+                  aria-hidden="true"
+                  className="hidden font-mono text-[9px] uppercase tracking-[0.24em] text-muted/80 [writing-mode:vertical-rl] sm:block"
+                >
+                  {biodata.label}
+                </span>
+              </div>
+
+              {/* Profil singkat dalam bingkai cut-corner */}
+              <div
+                className={`mt-7 bg-gradient-to-r from-accent/60 via-line to-gold/40 p-px ${CHAMFER_SM}`}
+              >
+                <div
+                  className={`relative bg-obsidian/80 px-5 py-5 ${CHAMFER_SM}`}
+                >
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute left-3 top-2 font-mono text-[10px] leading-none text-accent"
+                  >
+                    +
+                  </span>
+                  <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-muted">
+                    {labels.profilSiswa}
                   </p>
-                  <p className="mt-1 text-sm font-medium text-ink/90">
+                  <p className="mt-3 text-sm leading-relaxed text-ink/85 md:text-base">
+                    {biodata.profilSingkat}
+                  </p>
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute bottom-2 right-3 font-mono text-[10px] leading-none text-gold"
+                  >
+                    +
+                  </span>
+                </div>
+              </div>
+
+              {/* Modul data taktis */}
+              <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                <DataModule code="A1" label={labels.alamat}>
+                  <p className="text-sm font-semibold leading-snug text-ink">
                     {biodata.sekolah.nama}
                   </p>
-                  <p className="mt-1 text-xs leading-relaxed text-muted">
+                  <p className="mt-2 text-xs leading-relaxed text-muted">
                     {biodata.sekolah.alamat}
                   </p>
-                  <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.16em] text-accent">
-                    {biodata.jurusan}
+                </DataModule>
+
+                <DataModule code="A2" label={labels.periodeMagang}>
+                  <p className="font-mono text-[11px] leading-snug text-gold">
+                    {hero.periode.label}
                   </p>
+                  <p className="mt-2 font-mono text-[9px] tracking-[0.08em] text-muted">
+                    {hero.periode.mulai} <span className="text-accent">→</span>{" "}
+                    {hero.periode.selesai}
+                  </p>
+                </DataModule>
+
+                <DataModule code="A3" label={labels.kontak}>
+                  <a
+                    href={`mailto:${biodata.kontak.email}`}
+                    className="block break-all text-xs text-ink underline decoration-line underline-offset-4 transition-colors hover:decoration-accent"
+                  >
+                    {biodata.kontak.email}
+                  </a>
+                  <a
+                    href={`tel:${biodata.kontak.telepon.replace(/[^0-9+]/g, "")}`}
+                    className="mt-2 block font-mono text-[11px] text-muted transition-colors hover:text-ink"
+                  >
+                    {biodata.kontak.telepon}
+                  </a>
+                </DataModule>
+              </div>
+
+              {/* HUD action chips */}
+              <div className="mt-7 border-t border-line pt-5">
+                <div className="mb-3 flex items-center justify-between gap-3">
+                  <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-muted">
+                    {HUD.links}
+                  </p>
+                  <span className="font-mono text-[9px] text-gold">
+                    [{String(biodata.tautan.length).padStart(2, "0")}]
+                  </span>
+                </div>
+
+                <div className="flex flex-wrap gap-2">
+                  {biodata.tautan.map((tautan) => (
+                    <a
+                      key={tautan.label}
+                      href={tautan.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={`group relative inline-flex items-center gap-2 bg-surface px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.14em] text-muted transition-colors hover:text-ink ${CHAMFER_SM}`}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-accent/60 to-gold/50"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className={`pointer-events-none absolute inset-px bg-surface ${CHAMFER_SM}`}
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 bg-accent/20 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                      />
+                      <Icon
+                        name={tautan.icon}
+                        size={14}
+                        className="relative z-10 text-gold"
+                      />
+                      <span className="relative z-10">{tautan.label}</span>
+                      <ArrowUpRight
+                        size={12}
+                        strokeWidth={1.75}
+                        className="relative z-10 opacity-50 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      />
+                    </a>
+                  ))}
                 </div>
               </div>
-            </BentoCard>
-
-            <div className="mt-4 grid gap-4 sm:grid-cols-2">
-              <BentoCard label={labels.kontak}>
-                <a
-                  href={`mailto:${biodata.kontak.email}`}
-                  className="break-all text-sm text-ink/85 underline decoration-line underline-offset-4 transition-colors hover:decoration-accent"
-                >
-                  {biodata.kontak.email}
-                </a>
-                <p className="mt-3 font-mono text-xs text-muted">
-                  {biodata.kontak.telepon}
-                </p>
-              </BentoCard>
-
-              <BentoCard label={labels.profilSiswa}>
-                <p className="font-mono text-xs text-ink/85">
-                  {labels.nisn}: <span className="text-ink">{hero.nisn}</span>
-                </p>
-                <p className="mt-2 font-mono text-xs text-ink/85">
-                  {labels.kelas}: <span className="text-ink">{hero.kelas}</span>
-                </p>
-              </BentoCard>
             </div>
-          </div>
-        </Reveal>
-
-        <Reveal delay={0.12} className="lg:col-span-12">
-          <div className="flex flex-wrap gap-3 border-t border-line pt-6">
-            {biodata.tautan.map((tautan) => (
-              <a
-                key={tautan.label}
-                href={tautan.href}
-                target="_blank"
-                rel="noreferrer"
-                className="group inline-flex items-center gap-3 rounded-[2px] border border-line bg-surface px-4 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-muted transition-colors hover:border-accent/50 hover:text-ink"
-              >
-                <Icon name={tautan.icon} size={14} className="text-gold" />
-                {tautan.label}
-                <ArrowUpRight
-                  size={12}
-                  strokeWidth={1.75}
-                  className="opacity-50 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                />
-              </a>
-            ))}
           </div>
         </Reveal>
       </div>
