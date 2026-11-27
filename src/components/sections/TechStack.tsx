@@ -15,7 +15,7 @@ import { Section } from "@/components/ui/Section";
 import { cn } from "@/lib/utils";
 
 /* Chrome HUD: literal decoratif, bukan konten yang dikelola di internshipData. */
-const HUD_TITLE = "06 // SKILL_MATRIX";
+const HUD_TITLE = "04 // SKILL_MATRIX";
 
 /* Class Tailwind ditulis literal agar terdeteksi oleh scanner Tailwind v4. */
 const CHAMFER_XS =
@@ -209,7 +209,7 @@ export function TechStack() {
     return (
       <Section
         id="keahlian"
-        index="06"
+        index="04"
         eyebrow={skills.eyebrow}
         title={skills.label}
       >
@@ -243,7 +243,7 @@ export function TechStack() {
   return (
     <Section
       id="keahlian"
-      index="06"
+      index="04"
       eyebrow={skills.eyebrow}
       title={skills.label}
       hideHeader

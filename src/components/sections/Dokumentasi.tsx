@@ -380,7 +380,7 @@ export function Dokumentasi() {
     <Section
       ref={sectionRef}
       id="dokumentasi"
-      index="05"
+      index="06"
       eyebrow={labels.dokumentasiEyebrow}
       title={labels.dokumentasi}
     >

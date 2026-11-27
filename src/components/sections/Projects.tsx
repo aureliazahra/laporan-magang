@@ -131,7 +131,7 @@ export function Projects() {
   return (
     <Section
       id="proyek"
-      index="04"
+      index="05"
       eyebrow={internshipData.nav.find((item) => item.id === "proyek")?.label ?? ""}
       title={labels.proyek}
     >

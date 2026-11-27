@@ -213,9 +213,9 @@ export const internshipData = {
     { id: "biodata", label: "Biodata" },
     { id: "iduka", label: "IDUKA" },
     { id: "pendahuluan", label: "Pendahuluan" },
+    { id: "keahlian", label: "Keahlian" },
     { id: "proyek", label: "Proyek" },
     { id: "dokumentasi", label: "Dokumentasi" },
-    { id: "keahlian", label: "Keahlian" },
     { id: "penutupan", label: "Penutupan" },
   ],
 
