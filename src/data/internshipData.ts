@@ -251,20 +251,19 @@ export const internshipData = {
   },
 
   hero: {
-    judulLaporan:
-      "Laporan Praktik Kerja Lapangan (PKL) di 3PM-Solution",
+    judulLaporan: "Laporan Praktik Kerja Lapangan (PKL) di 3PM-Solution",
     tagline:
       "Catatan perjalanan, proses belajar, dan hasil karya selama menjalani praktik kerja lapangan di dunia industri.",
     periode: {
-      mulai: "2025-01-06",
-      selesai: "2025-06-20",
-      label: "Januari — Juni 2025",
+      mulai: "13-07-2026",
+      selesai: "23-12-2026",
+      label: "Juli — Desember 2026",
     },
-    namaLengkap: "Aisyah Putri Ramadhani",
-    nisn: "3124567890",
-    kelas: "XII RPL 1",
+    namaLengkap: "Aurelia Zahra",
+    nisn: "0106419069",
+    kelas: "XII RPL C",
     highlight: [
-      { label: "Durasi Magang", value: "120", hint: "hari kerja" },
+      { label: "Durasi Magang", value: "116", hint: "hari kerja" },
       { label: "Proyek Selesai", value: "03", hint: "dari 3 target" },
       { label: "Teknologi Dipelajari", value: "12", hint: "tools & framework" },
     ],
@@ -273,86 +272,105 @@ export const internshipData = {
   biodata: {
     label: "Biodata Siswa",
     eyebrow: "Profil Peserta",
-    namaLengkap: "Aisyah Putri Ramadhani",
+    namaLengkap: "Aurelia Zahra",
     foto: {
-      src: "/images/profile-placeholder.svg",
-      alt: "Foto profil Aisyah Putri Ramadhani — placeholder geometris, akan diganti foto asli.",
+      src: "/images/profile.jpeg",
+      alt: "Foto profil Aurelia Zahra — placeholder geometris, akan diganti foto asli.",
     },
     fotoBadge: "[ FOTO SISWA // RPL ]",
     profilSingkat:
-      "Siswa kelas XII jurusan Rekayasa Perangkat Lunak yang antusias mempelajari pengembangan antarmuka web. Selama magang, saya berfokus pada pembangunan komponen UI yang konsisten, mudah dipelihara, dan nyaman digunakan. Saya terbiasa bekerja dengan Git, memperhatikan detail desain, dan senang mendokumentasikan proses pengerjaan.",
+      "Siswa kelas XII RPL C yang antusias mempelajari pengembangan perangkat lunak. Selama magang, saya berfokus menyajikan antarmuka pengguna yang interaktif dan mudah digunakan. Bersemangat untuk menerapkan teori yang dipelajari di sekolah ke dalam proyek nyata, sambil terus belajar praktik terbaik industri.",
     sekolah: {
-      nama: "SMK Negeri 8 Jakarta",
-      alamat: "Jl. Pendidikan No. 8, Jakarta Selatan, DKI Jakarta",
+      nama: "SMK Negeri 8 Malang",
+      alamat:
+        "Jl. Teluk Pacitan No. 54, Arjosari, Kec. Blimbing, Kota Malang, Jawa Timur 65126",
     },
     jurusan: "Rekayasa Perangkat Lunak (RPL)",
     kontak: {
-      email: "aisyah.pr@example.com",
-      telepon: "0812-3456-7890",
+      email: "aurelaurelzr@gmail.com",
+      telepon: "089699522320",
     },
     tautan: [
       {
         label: "GitHub",
-        href: "https://github.com/username-contoh",
+        href: "https://github.com/aureliazahra",
         icon: "github",
       },
       {
         label: "LinkedIn",
-        href: "https://www.linkedin.com/in/username-contoh",
+        href: "https://www.linkedin.com/in/aurelia-zr",
         icon: "linkedin",
       },
-      { label: "Email", href: "mailto:aisyah.pr@example.com", icon: "mail" },
+      { label: "Email", href: "mailto:aurelaurelzr@gmail.com", icon: "mail" },
     ],
   },
 
   iduka: {
     label: "Profil IDUKA",
     eyebrow: "Tempat Magang",
-    namaPerusahaan: "PT Lumina Teknologi Indonesia",
+    namaPerusahaan: "Software House",
     logo: {
-      src: "/images/iduka/logo-placeholder.svg",
-      alt: "Logo placeholder PT Lumina Teknologi Indonesia — akan diganti logo asli.",
+      src: "/images/iduka/logo.jpg",
+      alt: "Logo iduka",
     },
-    bidangUsaha: "Pengembangan perangkat lunak & konsultasi transformasi digital",
+    bidangUsaha: "3PM-Solution",
     alamat:
-      "Jl. Teknologi Raya No. 21, Kawasan Industri Kreatif, Jakarta Selatan, DKI Jakarta",
+      "Jl. Lkr. Blimbing Indah No.47, Pandanwangi, Kec. Blimbing, Kota Malang, Jawa Timur 65126",
     deskripsiSingkat:
-      "PT Lumina Teknologi Indonesia merupakan perusahaan teknologi yang membangun produk digital untuk kebutuhan operasional bisnis klien, mulai dari aplikasi internal hingga platform analitik. Perusahaan mengutamakan kode yang rapi, proses kolaboratif, dan pendekatan desain berbasis pengguna.",
+      "3PM Solution adalah software house dan konsultan TI yang berlokasi di Kota Malang, Jawa Timur. Perusahaan ini berdiri sejak tahun 2009 dan berfokus pada pengembangan perangkat lunak kustom serta solusi sistem informasi untuk bisnis maupun instansi.",
     divisiPenempatan: "Divisi Front-End Engineering",
     struktur: [
       {
-        peran: "Kepala Divisi Teknologi",
-        keterangan: "Memimpin arsitektur teknis dan menetapkan standar pengembangan.",
+        peran: "Owner",
+        keterangan:
+          "Memimpin pengembangan proyek, menentukan arah produk, serta mengawasi keseluruhan proses dan pengambilan keputusan.",
       },
       {
-        peran: "Pembimbing Lapangan",
-        keterangan: "Software engineer yang mendampingi proses coding, review, dan debugging harian.",
+        peran: "Developer",
+        keterangan:
+          "Mengembangkan dan memelihara sistem, menulis kode, serta menangani debugging dan perbaikan teknis.",
       },
       {
-        peran: "Tim Front-End",
-        keterangan: "Tiga engineer yang bersama saya membangun antarmuka produk internal.",
+        peran: "System Analyst",
+        keterangan:
+          "Menganalisis kebutuhan sistem, menyusun alur kerja, serta merancang spesifikasi dan solusi teknis.",
       },
       {
-        peran: "Tim QA & Desain",
-        keterangan: "Menyediakan spesifikasi desain dan melakukan pengujian sebelum rilis.",
+        peran: "Programmer",
+        keterangan:
+          "Mengimplementasikan rancangan sistem ke dalam kode program serta memastikan fungsionalitas berjalan sesuai kebutuhan.",
+      },
+      {
+        peran: "Ui Designer",
+        keterangan:
+          "Merancang tampilan dan antarmuka aplikasi dengan memperhatikan konsistensi visual, kemudahan penggunaan, dan pengalaman pengguna.",
+      },
+      {
+        peran: "Designer",
+        keterangan:
+          "Menciptakan konsep dan elemen visual untuk mendukung identitas, kebutuhan, serta komunikasi produk.",
+      },
+      {
+        peran: "Ilustrator",
+        keterangan:
+          "Membuat ilustrasi dan aset grafis yang mendukung tampilan visual serta karakteristik desain produk.",
       },
     ],
-    website: "https://example.com/lumina",
+    website: "https://www.3pm-solution.com/",
   },
 
   pendahuluan: {
     label: "Pendahuluan",
     eyebrow: "Latar & Tujuan",
     latarBelakang: [
-      "Perkembangan teknologi informasi menuntut tenaga kerja yang tidak hanya memahami teori, tetapi juga mampu menerapkannya langsung dalam proses pengembangan perangkat lunak. Dunia industri memiliki alur kerja, standar kode, serta dinamika tim yang berbeda dengan lingkungan sekolah.",
-      "Berdasarkan hal tersebut, praktik kerja lapangan menjadi sarana penting untuk menjembatani pembelajaran di kelas dengan kebutuhan dunia kerja. Melalui magang di PT Lumina Teknologi Indonesia, saya berkesempatan terlibat langsung dalam pengembangan produk digital sejak tahap perencanaan hingga evaluasi.",
+      "Perkembangan teknologi informasi menuntut tenaga kerja yang tidak hanya memahami teori, tetapi juga mampu menerapkannya langsung dalam proses pengembangan perangkat lunak. Dunia industri memiliki alur kerja, serta dinamika tim yang berbeda dengan lingkungan sekolah.",
+      "Berdasarkan hal tersebut, praktik kerja lapangan menjadi sarana penting untuk menjembatani pembelajaran di kelas dengan kebutuhan dunia kerja. Melalui magang di 3PM-Solution, saya berkesempatan terlibat langsung dalam pengembangan produk digital sejak tahap perencanaan hingga evaluasi.",
       "Laporan ini disusun untuk mendokumentasikan seluruh proses magang, mulai dari profil IDUKA, pelaksanaan pekerjaan, proyek yang dihasilkan, hingga refleksi akhir berupa kesimpulan dan saran.",
     ],
     tujuanMagang: [
       "Menerapkan pengetahuan Rekayasa Perangkat Lunak dalam pengembangan aplikasi nyata.",
       "Memahami alur kerja tim engineering, mulai dari branch Git, code review, hingga deploy.",
-      "Meningkatkan kemampuan komunikasi dan kolaborasi bersama rekan kerja serta pemangku kepentingan.",
-      "Mengenalkan standar kualitas kode, pengujian, dan dokumentasi yang digunakan di industri.",
+      "Meningkatkan kemampuan komunikasi dan kolaborasi bersama rekan kerja.",
     ],
     manfaat: [
       "Bagi siswa: memperoleh pengalaman praktis, portofolio proyek, dan gambaran nyata budaya kerja teknologi.",
@@ -363,102 +381,92 @@ export const internshipData = {
 
   projek: [
     {
-      id: "dashboard-analitik",
-      judul: "Dashboard Analitik Kinerja Tim",
-      kategori: "Front-End / Data Visualization",
+      id: "dotbeauty",
+      judul: "DotBeauty - Ticketing & Booking System",
+      kategori: "Front-End",
       status: "Selesai",
       ringkasan:
-        "Antarmuka dashboard yang menyatukan metrik kinerja proyek ke dalam satu halaman real-time, menggantikan rekap manual berbasis spreadsheet.",
+        "Website untuk memudahkan proses peminjaman barang dan pelaporan kerusakan dalam satu platform, serta membantu admin memantau lokasi pengguna.",
       masalah:
-        "Data progres harian tersebar di beberapa spreadsheet dan pesan chat, sehingga manajer perlu waktu lama untuk menyusun laporan mingguan dan sering menemukan angka yang tidak konsisten.",
+        "Proses peminjaman barang dan pelaporan kerusakan membutuhkan komunikasi antara pengguna dan admin. Jika tidak dikelola dengan baik, permintaan peminjaman maupun laporan kerusakan bisa sulit dipantau.",
       solusi:
-        "Saya membangun dashboard terpusat yang menarik data dari REST API, menyajikan kartu metrik, grafik tren, dan tabel detail yang dapat difilter berdasarkan rentang waktu serta diekspor ke CSV.",
-      techStack: [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Recharts",
-        "REST API",
-      ],
+        "Saya mengembangkan website yang memungkinkan pengguna mengajukan peminjaman barang dan melaporkan kerusakan melalui sistem tiket. Admin dapat mengelola data barang, memeriksa permintaan, memperbarui status tiket, serta melihat lokasi pengguna melalui Google Maps.",
+      techStack: ["Angular", "TypeScript", "Google Maps API", "REST API"],
       fiturUtama: [
-        "Kartu metrik ringkas (progress, velocity, dan blocker)",
-        "Filter rentang waktu dan grup tim",
-        "Grafik tren mingguan interaktif",
-        "Ekspor tabel ke format CSV",
-        "Tampilan responsif dengan mode gelap",
+        "Pengajuan peminjaman barang",
+        "Pelaporan kerusakan atau kendala barang",
+        "Pemantauan status tiket peminjaman dan laporan",
+        "Riwayat permintaan pengguna",
+        "Peta lokasi pengguna dan admin",
+        "Pengelolaan data barang dan pengguna",
+        "Pengaturan peran dan hak akses pengguna",
       ],
       tautan: {
-        demo: "https://example.com/demo/dashboard-analitik",
-        repo: "https://github.com/username-contoh/dashboard-analitik",
+        // demo: "https://example.com/demo/dashboard-analitik",
+        repo: "https://gitlab.com/aurelaurelzr/dotbeauty-ng",
       },
       screenshot: {
-        src: "/images/projects/dashboard-analitik.svg",
-        alt: "Placeholder tampilan dashboard analitik kinerja tim",
-        caption: "Tampilan utama dashboard — placeholder, akan diganti screenshot asli.",
+        src: "/images/docs/13.jpeg",
+        alt: "Tampilan website DotBeauty",
+        caption: "Dashboard dan fitur pengelolaan peminjaman barang.",
       },
     },
     {
-      id: "portal-dokumentasi",
-      judul: "Portal Dokumentasi Internal",
-      kategori: "Front-End / Content",
+      id: "brinzamas",
+      judul: "Katalog Minuman Herbal Instan Brinzamas",
+      kategori: "Front-End",
       status: "Selesai",
       ringkasan:
-        "Situs dokumentasi ringan untuk onboarding karyawan baru, berisi panduan proses, konvensi kode, dan FAQ yang mudah dicari.",
+        "Website katalog untuk menampilkan berbagai produk minuman herbal Brinzamas, lengkap dengan informasi harga dan promo yang dapat dilihat oleh calon pembeli.",
       masalah:
-        "Dokumen onboarding tersimpan di folder bersama tanpa struktur yang jelas. Karyawan baru sering bertanya hal yang sama berulang kali kepada tim engineering.",
+        "Informasi produk, harga, dan promo belum tersedia dalam satu tempat yang mudah diakses. Calon pembeli perlu menghubungi penjual terlebih dahulu untuk mengetahui detail produk yang tersedia.",
       solusi:
-        "Dokumen dikonversi ke format MDX dan disajikan dalam situs statis dengan navigasi bertingkat, pencarian teks lokal, serta tautan langsung ke setiap bagian panduan.",
-      techStack: ["Next.js", "MDX", "Tailwind CSS", "Fuse.js", "Git"],
+        "Saya membuat website katalog yang menampilkan daftar produk, harga, dan informasi promo Brinzamas. Website ini juga menyediakan tombol pemesanan yang langsung mengarahkan pengunjung ke WhatsApp untuk menghubungi penjual.",
+      techStack: ["Angular", "TypeScript", "Supabase", "Tailwind CSS"],
       fiturUtama: [
-        "Pencarian cepat di seluruh dokumentasi",
-        "Sidebar navigasi bertingkat",
-        "Komponen kode siap salin (copy button)",
-        "Halaman FAQ yang dapat diperbarui tim",
-        "Optimasi untuk pembaca mobile",
+        "Daftar produk minuman herbal beserta deskripsinya",
+        "Informasi harga setiap produk",
+        "Tampilan informasi promo dan penawaran",
+        "Halaman detail produk",
+        "Tombol pemesanan langsung melalui WhatsApp",
+        "Halaman admin untuk mengelola produk",
       ],
       tautan: {
-        demo: "https://example.com/demo/portal-dokumentasi",
-        repo: "https://github.com/username-contoh/portal-dokumentasi",
+        demo: "",
+        repo: "https://gitlab.com/aurelaurelzr/brinza-herb",
       },
       screenshot: {
-        src: "/images/projects/portal-dokumentasi.svg",
-        alt: "Placeholder tampilan portal dokumentasi internal",
-        caption: "Halaman panduan — placeholder, akan diganti screenshot asli.",
+        src: "/images/docs/18.jpeg",
+        alt: "Tampilan katalog produk Brinzamas",
+        caption: "Halaman katalog produk minuman herbal Brinzamas.",
       },
     },
     {
-      id: "papan-tugas",
-      judul: "Papan Tugas Kolaboratif",
-      kategori: "Full-Stack / Productivitas",
+      id: "aplikasi-kas-bendahara",
+      judul: "Aplikasi Kas Bendahara",
+      kategori: "Front-End / Produktivitas",
       status: "Berjalan",
       ringkasan:
-        "Aplikasi papan Kanban sederhana untuk melacak tugas harian tim dengan status, prioritas, dan penanggung jawab yang jelas.",
+        "Aplikasi untuk membantu bendahara mencatat pemasukan dan pengeluaran kas, mengelola anggaran, serta melihat kondisi keuangan organisasi dengan lebih mudah.",
       masalah:
-        "Koordinasi tugas masih dilakukan lewat chat, sehingga prioritas dan siapa yang mengerjakan sesuatu menjadi sulit dilacak dan mudah terlewat.",
+        "Pencatatan uang kas secara manual dapat membuat data transaksi sulit dikelola dan berisiko terjadi kesalahan dalam perhitungan. Selain itu, bendahara juga membutuhkan waktu lebih untuk memeriksa jumlah pemasukan, pengeluaran, dan sisa saldo.",
       solusi:
-        "Saya mengimplementasikan papan Kanban dengan pembaruan status instan, label prioritas, serta penyimpanan data terpusat agar seluruh tim melihat kondisi yang sama.",
-      techStack: [
-        "React",
-        "TypeScript",
-        "Zustand",
-        "Node.js",
-        "Express",
-        "PostgreSQL",
-      ],
+        "Saya mengembangkan aplikasi yang memudahkan bendahara dalam mencatat setiap transaksi pemasukan dan pengeluaran, mengelola data keuangan, serta melihat laporan kas dalam satu tempat. Dengan begitu, pencatatan dan pemantauan keuangan menjadi lebih teratur.",
+      techStack: ["Flutter", "Dart", "ASP.NET Core", "PostgreSQL"],
       fiturUtama: [
-        "Pemindahan kartu antar kolom (drag & drop)",
-        "Label prioritas dan tenggat waktu",
-        "Filter berdasarkan penanggung jawab",
-        "Ringkasan beban kerja per anggota tim",
-        "Penyimpanan data melalui API",
+        "Pencatatan pemasukan dan pengeluaran kas",
+        "Pengelolaan data transaksi",
+        "Pemantauan saldo kas",
+        "Laporan keuangan",
+        "Pengelolaan anggaran",
       ],
       tautan: {
-        repo: "https://github.com/username-contoh/papan-tugas",
+        repo: "https://github.com/rryoukou/Front-end-aplikasi-bendahara",
       },
       screenshot: {
-        src: "/images/projects/papan-tugas.svg",
-        alt: "Placeholder tampilan papan tugas kolaboratif",
-        caption: "Board Kanban — placeholder, akan diganti screenshot asli.",
+        src: "/images/iduka/bendahara.png",
+        alt: "Tampilan aplikasi kas bendahara",
+        caption: "Halaman utama aplikasi pengelolaan kas bendahara.",
       },
     },
   ],
@@ -467,61 +475,121 @@ export const internshipData = {
     {
       id: "orientasi-awal",
       judul: "Orientasi Awal di IDUKA",
-      tanggal: "06 Januari 2025",
+      tanggal: "13 Juli 2026",
       kategori: "Orientasi",
       deskripsi:
-        "Hari pertama magang dimulai dengan pengenalan kantor, struktur divisi, serta penjelasan alur kerja dan peraturan yang berlaku di lingkungan IDUKA.",
+        "Mengikuti kegiatan pengenalan lingkungan kerja di IDUKA, mulai dari mengenal area kantor, struktur tim, hingga memahami aturan dan alur kerja yang diterapkan selama kegiatan magang.",
       foto: {
-        src: "/images/docs/01-orientasi.svg",
-        alt: "Ilustrasi placeholder orientasi awal magang di kantor IDUKA.",
+        src: "/images/docs/orientasi.jpeg",
+        alt: "Kegiatan orientasi awal magang di kantor IDUKA.",
       },
     },
     {
       id: "rapat-tim-pertama",
-      judul: "Rapat Tim dan Pembagian Tugas",
-      tanggal: "14 Januari 2025",
+      judul: "Rapat dan Pembahasan Aplikasi",
+      tanggal: "18 September 2026",
       kategori: "Kolaborasi",
       deskripsi:
-        "Bersama tim front-end, saya mengikuti rapat mingguan untuk menentukan target sprint, membahas kebutuhan fitur, dan membagi tanggung jawab pengerjaan.",
+        "Mengikuti rapat bersama tim untuk membahas aplikasi yang sedang dikembangkan, mulai dari fungsi aplikasi, kebutuhan fitur, hingga rencana pengerjaan selanjutnya.",
       foto: {
-        src: "/images/docs/02-rapat-tim.svg",
-        alt: "Ilustrasi placeholder rapat tim dan pembagian tugas magang.",
+        src: "/images/docs/6.jpeg",
+        alt: "Kegiatan rapat bersama tim membahas pengembangan aplikasi.",
       },
     },
     {
       id: "implementasi-ui",
-      judul: "Sesi Implementasi Antarmuka",
-      tanggal: "12 Februari 2025",
-      kategori: "Pengembangan",
+      judul: "Perancangan dan Desain Aplikasi",
+      tanggal: "20 September 2026",
+      kategori: "Perancangan",
       deskripsi:
-        "Foto dokumentasi saat menyusun komponen antarmuka, mulai dari struktur layout hingga penyesuaian detail tipografi dan warna sesuai desain.",
+        "Melakukan perancangan tampilan aplikasi, mulai dari menyusun layout, menentukan warna dan tipografi, hingga merancang tampilan setiap halaman agar mudah digunakan dan sesuai dengan kebutuhan aplikasi.",
       foto: {
-        src: "/images/docs/03-implementasi.svg",
-        alt: "Ilustrasi placeholder sesi implementasi antarmuka di komputer kerja.",
+        src: "/images/docs/11.jpeg",
+        alt: "Kegiatan merancang dan mendesain tampilan aplikasi.",
       },
     },
     {
       id: "review-code",
-      judul: "Code Review dan Pengujian",
-      tanggal: "18 April 2025",
-      kategori: "Kualitas",
+      judul: "Pengembangan Aplikasi",
+      tanggal: "10 Oktober 2026",
+      kategori: "Pengembangan",
       deskripsi:
-        "Pembimbing lapangan meninjau kode yang saya buat, memberikan masukan terkait struktur komponen, lalu bersama kami menguji fitur sebelum dirilis.",
+        "Melakukan proses pembangunan dan pengembangan aplikasi dengan mulai menerapkan desain ke dalam kode program, membuat fitur sesuai kebutuhan, serta menyesuaikan tampilan dan fungsi aplikasi agar dapat berjalan dengan baik.",
       foto: {
-        src: "/images/docs/04-review.svg",
-        alt: "Ilustrasi placeholder kegiatan code review dan pengujian fitur.",
+        src: "/images/docs/10.jpeg",
+        alt: "Kegiatan membangun dan mengembangkan aplikasi.",
+      },
+    },
+    {
+      id: "momen-bersama",
+      judul: "Random Moments with Friends",
+      tanggal: "28 Agustus 2026",
+      kategori: "Kebersamaan",
+      deskripsi:
+        "Beberapa momen spontan bersama teman-teman selama kegiatan magang. Mulai dari menghabiskan waktu bersama hingga mengabadikan keseruan kecil di sela-sela kegiatan.",
+      foto: {
+        src: "/images/docs/7.jpeg",
+        alt: "Foto bersama teman-teman selama kegiatan magang.",
       },
     },
     {
       id: "presentasi-akhir",
-      judul: "Presentasi Hasil Magang",
-      tanggal: "20 Juni 2025",
-      kategori: "Presentasi",
+      judul: "Revisi dan Pengembangan Aplikasi",
+      tanggal: "19 Oktober 2026",
+      kategori: "Pengembangan",
       deskripsi:
-        "Di akhir masa magang, saya mempresentasikan ketiga proyek yang dihasilkan, tantangan yang dihadapi, serta hal-hal yang dipelajari selama enam bulan.",
+        "Melakukan revisi dan pengembangan aplikasi berdasarkan hasil evaluasi dan masukan yang diberikan. Kegiatan ini meliputi perbaikan fitur, penyesuaian tampilan, serta penyempurnaan fungsi aplikasi agar berjalan lebih baik.",
       foto: {
-        src: "/images/docs/05-presentasi.svg",
-        alt: "Ilustrasi placeholder presentasi hasil magang di depan tim.",
+        src: "/images/docs/3.jpeg",
+        alt: "Kegiatan revisi dan pengembangan aplikasi selama magang.",
+      },
+    },
+    {
+      id: "web-pertama",
+      judul: "Proyek Web Pertama",
+      tanggal: "24 Juli 2026",
+      kategori: "Pengembangan",
+      deskripsi:
+        "Dokumentasi proses pengerjaan web pertama selama magang. Menjadi salah satu pengalaman awal dalam mengenal proses pembuatan website, mulai dari perancangan tampilan hingga penerapan fitur ke dalam aplikasi.",
+      foto: {
+        src: "/images/docs/13.jpeg",
+        alt: "Dokumentasi pengerjaan proyek web pertama selama magang.",
+      },
+    },
+    {
+      id: "sticky-notes-todo",
+      judul: "Daily To-Do List",
+      tanggal: "14 November 2026",
+      kategori: "Produktivitas",
+      deskripsi:
+        "Mencatat daftar tugas dan pekerjaan yang perlu diselesaikan menggunakan sticky notes. Cara sederhana untuk mengatur kegiatan harian, mengingat pekerjaan yang belum selesai, dan menjaga pekerjaan tetap terarah.",
+      foto: {
+        src: "/images/docs/16.jpeg",
+        alt: "Dokumentasi daftar tugas harian yang ditulis pada sticky notes.",
+      },
+    },
+    {
+      id: "outing-budug-asu",
+      judul: "Office Outing to Budug Asu",
+      tanggal: "10 September 2026",
+      kategori: "Kebersamaan",
+      deskripsi:
+        "Mengikuti kegiatan outing bersama rekan kerja ke Budug Asu. Menjadi kesempatan untuk melepas penat, menikmati suasana alam, dan menghabiskan waktu bersama di luar lingkungan kantor.",
+      foto: {
+        src: "/images/docs/budugasu.jpeg",
+        alt: "Dokumentasi kegiatan outing kantor ke Budug Asu.",
+      },
+    },
+    {
+      id: "teman-seperjalanan",
+      judul: "People Along the Way",
+      tanggal: "5 Agustus 2026",
+      kategori: "Kebersamaan",
+      deskripsi:
+        "Orang-orang yang menjadi bagian dari perjalanan magang selama enam bulan. Berbagi pengalaman, belajar bersama, dan menciptakan banyak kenangan yang membuat perjalanan ini terasa lebih berarti.",
+      foto: {
+        src: "/images/docs/pren.jpeg",
+        alt: "Dokumentasi bersama teman-teman selaa masa magang.",
       },
     },
   ],
@@ -530,27 +598,68 @@ export const internshipData = {
     label: "Tech Stack & Skills",
     eyebrow: "Kompetensi",
     hard: [
-      { nama: "Next.js", grup: "Frontend", keterangan: "App Router & server components" },
-      { nama: "React", grup: "Frontend", keterangan: "Komponen & state management" },
-      { nama: "TypeScript", grup: "Frontend", keterangan: "Strong typing untuk UI" },
-      { nama: "Tailwind CSS", grup: "Frontend", keterangan: "Design system berbasis utility" },
-      { nama: "Framer Motion", grup: "Frontend", keterangan: "Animasi scroll ringan" },
-      { nama: "JavaScript", grup: "Dasar", keterangan: "ES6+ & DOM API" },
-      { nama: "REST API", grup: "Backend", keterangan: "Integrasi data client-server" },
-      { nama: "PostgreSQL", grup: "Backend", keterangan: "Query dasar & relasi tabel" },
-      { nama: "Node.js & Express", grup: "Backend", keterangan: "Endpoint sederhana" },
-      { nama: "Git & GitHub", grup: "Tools", keterangan: "Branch, commit, pull request" },
+      {
+        nama: "React",
+        grup: "Frontend",
+        keterangan: "Komponen & state management",
+      },
+      {
+        nama: "TypeScript",
+        grup: "Frontend",
+        keterangan: "Strong typing untuk UI",
+      },
+      {
+        nama: "Tailwind CSS",
+        grup: "Frontend",
+        keterangan: "Design system berbasis utility",
+      },
+      {
+        nama: "REST API",
+        grup: "Backend",
+        keterangan: "Integrasi data client-server",
+      },
+      {
+        nama: "Node.js & Express",
+        grup: "Backend",
+        keterangan: "Endpoint sederhana",
+      },
+      {
+        nama: "Git & GitHub",
+        grup: "Tools",
+        keterangan: "Branch, commit, pull request",
+      },
       { nama: "Figma", grup: "Tools", keterangan: "Membaca desain & spacing" },
-      { nama: "Vercel", grup: "Tools", keterangan: "Deploy & preview link" },
+      { nama: "Flutter", grup: "Tools", keterangan: "Deploy & preview link" },
     ],
     soft: [
-      { nama: "Komunikasi", keterangan: "Menyampaikan progres dan kendala dengan jelas" },
-      { nama: "Kerja Tim", keterangan: "Berkolaborasi dalam review dan pair programming" },
-      { nama: "Manajemen Waktu", keterangan: "Mengatur prioritas beberapa tugas sekaligus" },
-      { nama: "Problem Solving", keterangan: "Mendekati bug secara sistematis" },
-      { nama: "Adaptabilitas", keterangan: "Cepat menyesuaikan tooling dan alur kerja baru" },
-      { nama: "Tanggung Jawab", keterangan: "Menuntaskan tugas sesuai target yang disepakati" },
-      { nama: "Dokumentasi", keterangan: "Mencatat keputusan teknis agar mudah dilanjutkan" },
+      {
+        nama: "Komunikasi",
+        keterangan: "Menyampaikan progres dan kendala dengan jelas",
+      },
+      {
+        nama: "Kerja Tim",
+        keterangan: "Berkolaborasi dalam review dan pair programming",
+      },
+      {
+        nama: "Manajemen Waktu",
+        keterangan: "Mengatur prioritas beberapa tugas sekaligus",
+      },
+      {
+        nama: "Problem Solving",
+        keterangan: "Mendekati bug secara sistematis",
+      },
+      {
+        nama: "Adaptabilitas",
+        keterangan: "Cepat menyesuaikan tooling dan alur kerja baru",
+      },
+      {
+        nama: "Tanggung Jawab",
+        keterangan: "Menuntaskan tugas sesuai target yang disepakati",
+      },
+      {
+        nama: "Dokumentasi",
+        keterangan: "Mencatat keputusan teknis agar mudah dilanjutkan",
+      },
     ],
   },
 
@@ -583,7 +692,8 @@ export const internshipData = {
   },
 
   footer: {
-    catatan: "Laporan Magang PKL • Rekayasa Perangkat Lunak • SMK Negeri 8 Jakarta",
+    catatan:
+      "Laporan Magang PKL • Rekayasa Perangkat Lunak • SMK Negeri 8 Jakarta",
     tahun: "2025",
   },
 } satisfies InternshipData;
