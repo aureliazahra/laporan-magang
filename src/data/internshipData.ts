@@ -90,6 +90,7 @@ export interface IdukaSection {
   bidangUsaha: string;
   alamat: string;
   deskripsiSingkat: string;
+  misi: string[];
   divisiPenempatan: string;
   struktur: {
     peran: string;
@@ -257,7 +258,7 @@ export const internshipData = {
     periode: {
       mulai: "13-07-2026",
       selesai: "23-12-2026",
-      label: "Juli — Desember 2026",
+      label: "Juli G�� Desember 2026",
     },
     namaLengkap: "Aurelia Zahra",
     nisn: "0106419069",
@@ -275,7 +276,7 @@ export const internshipData = {
     namaLengkap: "Aurelia Zahra",
     foto: {
       src: "/images/profile.jpeg",
-      alt: "Foto profil Aurelia Zahra — placeholder geometris, akan diganti foto asli.",
+      alt: "Foto profil Aurelia Zahra G�� placeholder geometris, akan diganti foto asli.",
     },
     fotoBadge: "[ FOTO SISWA // RPL ]",
     profilSingkat:
@@ -318,6 +319,10 @@ export const internshipData = {
       "Jl. Lkr. Blimbing Indah No.47, Pandanwangi, Kec. Blimbing, Kota Malang, Jawa Timur 65126",
     deskripsiSingkat:
       "3PM Solution adalah software house dan konsultan TI yang berlokasi di Kota Malang, Jawa Timur. Perusahaan ini berdiri sejak tahun 2009 dan berfokus pada pengembangan perangkat lunak kustom serta solusi sistem informasi untuk bisnis maupun instansi.",
+    misi: [
+      "Menciptakan aplikasi yang bermanfaat untuk mendukung kinerja manusia.",
+      "Mengembangkan sumber daya manusia yang kreatif dan andal.",
+    ],
     divisiPenempatan: "Divisi Front-End Engineering",
     struktur: [
       {
@@ -693,7 +698,7 @@ export const internshipData = {
 
   footer: {
     catatan:
-      "Laporan Magang PKL • Rekayasa Perangkat Lunak • SMK Negeri 8 Jakarta",
+      "Laporan Magang PKL G�� Rekayasa Perangkat Lunak G�� SMK Negeri 8 Jakarta",
     tahun: "2025",
   },
 } satisfies InternshipData;

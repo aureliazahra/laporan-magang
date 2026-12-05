@@ -135,73 +135,102 @@ export function Iduka() {
 
   return (
     <Section id="iduka" index="02" eyebrow={iduka.eyebrow} title={iduka.label}>
-      <div className="grid gap-4 lg:grid-cols-12 lg:gap-6">
-        <Reveal className="lg:col-span-4">
-          <LogoModule
-            src={iduka.logo.src}
-            alt={iduka.logo.alt}
-            nama={iduka.namaPerusahaan}
+      <div className="relative isolate">
+        {/* Background gambar tipis: dekoratif, di belakang seluruh konten. */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
+        >
+          <Image
+            src="/images/docs/20.jpeg"
+            alt=""
+            fill
+            sizes="100vw"
+            className="object-cover opacity-[0.1]"
           />
-          <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
-            {HUD.uplink}
-          </p>
-        </Reveal>
+        </div>
 
-        <Reveal delay={0.06} className="lg:col-span-8">
-          <div className="grid gap-4">
-            <TerminalPanel code="T1" label={iduka.namaPerusahaan}>
-              <p className="text-balance text-xl font-semibold leading-snug tracking-[-0.035em] text-ink md:text-2xl">
-                {iduka.bidangUsaha}
-              </p>
-            </TerminalPanel>
+          <div className="grid gap-4 lg:grid-cols-12 lg:gap-6">
+          <Reveal className="lg:col-span-4">
+            <LogoModule
+              src={iduka.logo.src}
+              alt={iduka.logo.alt}
+              nama={iduka.namaPerusahaan}
+            />
+            <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.18em] text-muted">
+              {HUD.uplink}
+            </p>
+          </Reveal>
 
-            <TerminalPanel code="T2" label={HUD.brief}>
-              <p className="max-w-3xl text-sm leading-relaxed text-muted md:text-base">
-                {iduka.deskripsiSingkat}
-              </p>
-            </TerminalPanel>
-
-            <div className="grid gap-4 sm:grid-cols-2">
-              <TerminalPanel code="T3" label={labels.alamat}>
-                <p className="text-xs leading-relaxed text-ink/85">{iduka.alamat}</p>
+          <Reveal delay={0.06} className="lg:col-span-8">
+            <div className="grid gap-4">
+              <TerminalPanel code="T1" label={iduka.namaPerusahaan}>
+                <p className="text-balance text-xl font-semibold leading-snug tracking-[-0.035em] text-ink md:text-2xl">
+                  {iduka.bidangUsaha}
+                </p>
               </TerminalPanel>
 
-              <TerminalPanel code="T4" label={labels.website}>
-                <a
-                  href={iduka.website}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="block break-all font-mono text-xs text-ink/85 underline decoration-line underline-offset-4 transition-colors hover:decoration-accent"
-                >
-                  {iduka.website.replace(/^https?:\/\//, "")}
-                </a>
+              <TerminalPanel code="T2" label={HUD.brief}>
+                <p className="max-w-3xl text-sm leading-relaxed text-ink md:text-base">
+                  {iduka.deskripsiSingkat}
+                </p>
+              </TerminalPanel>
+
+              <TerminalPanel code="T3" label="Misi Perusahaan">
+                <ol className="space-y-2">
+                  {iduka.misi.map((item, index) => (
+                    <li key={item} className="flex gap-4">
+                      <span className="font-mono text-[10px] text-accent">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <p className="text-sm leading-relaxed text-ink">{item}</p>
+                    </li>
+                  ))}
+                </ol>
+              </TerminalPanel>
+
+              <div className="grid gap-4 sm:grid-cols-2">
+                <TerminalPanel code="T4" label={labels.alamat}>
+                  <p className="text-xs leading-relaxed text-ink">{iduka.alamat}</p>
+                </TerminalPanel>
+
+                <TerminalPanel code="T5" label={labels.website}>
+                  <a
+                    href={iduka.website}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="block break-all font-mono text-xs text-ink underline decoration-line underline-offset-4 transition-colors hover:decoration-accent"
+                  >
+                    {iduka.website.replace(/^https?:\/\//, "")}
+                  </a>
+                </TerminalPanel>
+              </div>
+
+              <TerminalPanel code="T6" label={iduka.divisiPenempatan}>
+                <ol className="divide-y divide-line">
+                  {iduka.struktur.map((item, index) => (
+                    <li
+                      key={item.peran}
+                      className="flex gap-4 py-3 first:pt-0 last:pb-0"
+                    >
+                      <span className="font-mono text-[10px] text-accent">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <div>
+                        <p className="text-sm font-medium text-ink">
+                          {item.peran}
+                        </p>
+                        <p className="mt-1 text-xs leading-relaxed text-ink">
+                          {item.keterangan}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
               </TerminalPanel>
             </div>
-
-            <TerminalPanel code="T5" label={iduka.divisiPenempatan}>
-              <ol className="divide-y divide-line">
-                {iduka.struktur.map((item, index) => (
-                  <li
-                    key={item.peran}
-                    className="flex gap-4 py-3 first:pt-0 last:pb-0"
-                  >
-                    <span className="font-mono text-[10px] text-accent">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <div>
-                      <p className="text-sm font-medium text-ink/90">
-                        {item.peran}
-                      </p>
-                      <p className="mt-1 text-xs leading-relaxed text-muted">
-                        {item.keterangan}
-                      </p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </TerminalPanel>
+          </Reveal>
           </div>
-        </Reveal>
       </div>
     </Section>
   );
