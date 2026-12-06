@@ -40,7 +40,6 @@ export interface Foto {
 export interface DokumentasiItem {
   id: string;
   judul: string;
-  /** Teks tanggal siap tampil, mis. "12 Februari 2025". */
   tanggal: string;
   kategori: string;
   deskripsi: string;
@@ -258,7 +257,7 @@ export const internshipData = {
     periode: {
       mulai: "13-07-2026",
       selesai: "23-12-2026",
-      label: "Juli G�� Desember 2026",
+      label: "Juli - Desember 2026",
     },
     namaLengkap: "Aurelia Zahra",
     nisn: "0106419069",
@@ -698,7 +697,7 @@ export const internshipData = {
 
   footer: {
     catatan:
-      "Laporan Magang PKL G�� Rekayasa Perangkat Lunak G�� SMK Negeri 8 Jakarta",
-    tahun: "2025",
+      "Laporan Magang PKL Rekayasa Perangkat Lunak SMK Negeri 8 Malang",
+    tahun: "2026",
   },
 } satisfies InternshipData;
