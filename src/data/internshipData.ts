@@ -604,7 +604,7 @@ export const internshipData = {
     eyebrow: "Kompetensi",
     hard: [
       {
-        nama: "React",
+        nama: "Angular",
         grup: "Frontend",
         keterangan: "Komponen & state management",
       },
