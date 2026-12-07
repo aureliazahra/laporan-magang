@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, FileText } from "lucide-react";
 import { internshipData } from "@/data/internshipData";
 import { Badge } from "@/components/ui/Badge";
 import { BentoCard } from "@/components/ui/BentoCard";
@@ -54,6 +54,15 @@ export function Hero() {
                 >
                   {labels.profilSiswa}
                   <ArrowRight size={14} strokeWidth={1.75} />
+                </a>
+                <a
+                  href="/images/docs/2627_XIIRPLC_AURELIA%20ZAHRA.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-[2px] border border-line px-5 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-muted transition-colors hover:border-muted hover:text-ink"
+                >
+                  {labels.lihatJurnal}
+                  <FileText size={14} strokeWidth={1.75} />
                 </a>
               </div>
             </Reveal>

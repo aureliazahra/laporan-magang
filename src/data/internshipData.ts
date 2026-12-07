@@ -156,6 +156,7 @@ export interface PenutupanSection {
 export interface UiLabels {
   merek: string;
   lihatProyek: string;
+  lihatJurnal: string;
   profilSiswa: string;
   demo: string;
   repo: string;
@@ -222,6 +223,7 @@ export const internshipData = {
   labels: {
     merek: "Laporan Magang",
     lihatProyek: "Lihat Proyek",
+    lihatJurnal: "Lihat Jurnal",
     profilSiswa: "Profil Siswa",
     demo: "Demo",
     repo: "Repo",
